@@ -1,0 +1,5 @@
+python-dotenv
+requests
+jira2markdown
+pathvalidate
+jira
